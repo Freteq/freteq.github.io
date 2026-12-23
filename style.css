@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+body{
+    background-color: #121212;
+    font-family: 'Poppins';
+    color: white;
+}
+menu{
+    margin: 0% 10% 0% 10%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+#menu-links{
+    display: flex;
+    gap: 20px;
+}
+.menu-link{
+    position: relative;
+    color: #b1b1b1;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.menu-link:hover{
+    color: white;
+}
+.menu-link::after{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: white;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s ease;
+}
+.menu-link:hover::after{
+    width: 100%;
+}
+#hero{
+    width: 80%;
+    height: 80vh;
+    display: flex;
+    margin: 0% 10% 0% 10%;
+}
+#hero-content, #main-hero-text{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    justify-content: center;
+    flex-direction: column;
+}
+#scroll-bottom{
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    padding-bottom: 1rem;
+    align-items: center;
+    gap: 10px;
+    opacity: 0;
+}
+#about{
+    height: 100vh;
+}
