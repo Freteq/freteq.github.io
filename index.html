@@ -3,64 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="src/images/freteq-logo-white.svg" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
-    <script src="src/script/animations.js" defer></script>
+    <script type="module" src="src/scripts/main.js" defer></script>
     <title>Freteq</title>
 </head>
 <body>
-    <menu hidden class="default-gap">
-        <h1>Freteq</h1>
-        <a href="#contact" class="linkanimation">Get in touch!</a>
+    <menu>
+        <img src="src/images/freteq-logo-white.svg" alt="Logo" height="50px">
+        <div id="menu-links">
+            <a href="#about" class="menu-link">O mnie</a>
+            <a href="#projects" class="menu-link">Projekty</a>
+            <a href="#contact" class="menu-link">Odezwij się</a>
+        </div>
     </menu>
-    <section id="hero">
-        <div>
-            <h1 id="hero-text">Jakieś motto czy coś</h1>
-            <h2 id="hero-paragraph" style="opacity: 0;">sites, apps and even more...</h2>
-            <!-- <p id="scroll-info">scroll</p> -->
-        </div>
-    </section>
-    <section id="about">
-        <div id="about-content" class="default-gap" style="display: flex;">
-            <div id="abt-cmd-wnd">
-                <div id="cmd-pasek">
-                    <p>Command line</p>
-                    <p onmouseover="this.style.color='red'" onmouseout="this.style.color='white'">x</p>
-                </div>
-                <div id="cmd-wnd-terminal">
-                    <p>Freteq [version 1.0.1]</p>
-                    <p>C:\user\you><span class="cursor">_</span><span class="command"></span></p>
-                    <p class="cmd-answer"></p>
-                </div>
+    <div id="hero">
+        <div id="hero-content">
+            <div id="main-hero-text">
+                <h1 id="mht-h1">Instead of putting something here<br>
+                <center>Just see what I can do</center></h1>
             </div>
-            <ul id="about-list">
-                <li><h2>Sites</h2></li>
-                <li><h2>Databases</h2></li>
-                <li><h2>Desktop applications</h2></li>
-                <li><h2>Custom Discord bots</h2></li>
-                <!-- <li><h2>And maybe game development</h2></li> -->
-            </ul>
+            <div id="scroll-bottom">
+                <img src="src/images/icons/mouse.svg" height='20px'>
+                <p>scroll for more</p>
+            </div>
         </div>
-    </section>
-    <footer>
-        <div class="default-gap">
-            <p>Powered by Freteq (2026)</p>
-            <p>PS. Yes, I used AI to make that image, so I wouldn't get sued over</p>
-            <p>PS2. Site is NOT finished yet, I will be adding more soon, for now Im working on something to show</p>
-            <a href="#hero" class="linkanimation">Go back to top</a>
-        </div>
-    </footer>
+    </div>
+    <div id="about">
+    </div>
 </body>
-<style>
-    footer p{
-        margin: 0px;
-    }
-    footer{
-        padding: 20px;
-        background-image: linear-gradient(to bottom, #09090B, #121212);
-        text-align: center;
-        font-size: smaller;
-    }
-</style>
-<script>
-</script>
 </html>
